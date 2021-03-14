@@ -30,7 +30,13 @@ A minimal weapon configuration is as follows:
 }
 ```
 
-"{my weapon id}" can be any identifier you want (with a limit of 63 characters), but it must not change once you've assigned it.  It's used internally to determine which items a player has equipped.
+"{my weapon id}" can be any unique identifier you want (with a limit of 63 characters), but it must not change once you've assigned it.  It's used internally to determine which items a player has equipped.  Ideas for unique identifiers include:
+
+- A UUID, such as `{3e8975f2-b1ad-40ef-b6f7-33a7a69a7df7}`
+- A name using reverse domain name notation, such as `com.github.me.MyFairAndBalancedWeapon`
+- ~~Your credit card number plus the three wacky digits on the back~~
+
+This is not displayed to players on the server, but may be used in admin commands.
 
 Here are the supported key / value entries:
 
