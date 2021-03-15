@@ -49,3 +49,5 @@ Here are the supported key / value entries:
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
 - `attributes_custom` is a subsection for [Custom Attribute framework attributes](https://github.com/nosoop/SM-TFCustAttr).  Follows mostly the same structure as `attributes_game`, but can be extended in certain ways.
+
+To load your weapon configuration and equip your item, run `sm plugins reload cwx`.
