@@ -41,10 +41,10 @@ This is not displayed to players on the server, but may be used in admin command
 Here are the supported key / value entries:
 
 - `name` defines the item name.  This is displayed to players.
-- `inherits` is a special key.  It takes a `name` from the game item schema (`items_game.txt`), and determines the item definition index, class name, and slots for that item.  So, if you wanted to create something based on the Shortstop, you can set the value to `The Shortstop`; if you want a multi-class Shotgun, you can set it to `Upgradeable TF_WEAPON_SHOTGUN_PRIMARY`.  And so on.
+- `inherits` is a special key.  It takes a `name` from the game item schema (`items_game.txt`), and determines the item definition index, class name, and class loadout slots.  So, if you wanted to create something based on the Shortstop, you can set the value to `The Shortstop`; if you want a multi-class Shotgun, you can set it to `Upgradeable TF_WEAPON_SHOTGUN_PRIMARY`.  And so on.
   - This is not required; you can instead manually specify those properties, as shown below.
 - `defindex` specifies the item definition index that the item should use.  If `inherits` is specified, this will override the value.
-- `item_class` specifies the entity class.  Unlike CW3, the full classname must be provided (that is, you need `tf_weapon_flamethrower` instead of `flamethrower`).  CWX translates multiclass item classnames.
+- `item_class` specifies the entity class.  Unlike CW3, the full classname must be provided (that is, you need `tf_weapon_flamethrower` instead of `flamethrower`).  CWX translates multiclass item classnames on creation time.
 - `used_by_classes` is a subsection containing class names and the corresponding loadout slot that the item can be used in; this can be used to apply items on classes that don't normally support it.  This *must* match the loadout slot that the game would normally put the item in; you can't assign a primary slot item to a non-primary slot in this way.
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
