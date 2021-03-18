@@ -2,7 +2,7 @@
 
 The installation comes with a sample config in `configs/cwx/example_items.txt`, with one primary weapon each for Pyro and Demoman as a demonstration.
 
-Once the plugin has been loaded in, switch to Pyro, open the chat and type `/cwx`.  In the menu that pops up, select the "Primary weapon" option, and then "The Airblaster".  You will have the weapon on your next respawn (immediately, if you are in your spawn room).
+Once the plugin has been loaded in, switch to Pyro, open the chat and type `/cwx`.  In the menu that pops up, select the "Primary weapon" option, and then "The Airblaster".  You will have the weapon the next time you touch the resupply locker or respawn (you will be respawned immediately if you've set your game to automatically respawn on loadout changes).
 
 Switch to Demoman, then select "The 'Grenade Launcher' Launcher".
 
@@ -42,11 +42,11 @@ Here are the supported key / value entries:
 
 - `name` defines the item name.  This is displayed to players.
 - `inherits` is a special key.  It takes a `name` from the game item schema (`items_game.txt`), and determines the item definition index, class name, and class loadout slots.  So, if you wanted to create something based on the Shortstop, you can set the value to `The Shortstop`; if you want a multi-class Shotgun, you can set it to `Upgradeable TF_WEAPON_SHOTGUN_PRIMARY`.  And so on.
-  - This is not required; you can instead manually specify those properties, as shown below.
+  - This is not required; you can instead manually specify those properties through the `defindex`, `item_class`, and `used_by_classes` keys described below.
 - `defindex` specifies the item definition index that the item should use.  If `inherits` is specified, this will override the value.
 - `item_class` specifies the entity class.  Unlike CW3, the full classname must be provided (that is, you need `tf_weapon_flamethrower` instead of `flamethrower`).  CWX translates multiclass item classnames on creation time.
 - `used_by_classes` is a subsection containing class names and the corresponding loadout slot that the item can be used in; this can be used to apply items on classes that don't normally support it.  This *must* match the loadout slot that the game would normally put the item in; you can't assign a primary slot item to a non-primary slot in this way.
-- `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.
+- `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
 - `attributes_custom` is a subsection for [Custom Attribute framework attributes](https://github.com/nosoop/SM-TFCustAttr).  Follows mostly the same structure as `attributes_game`, but can be extended in certain ways.
 - `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to use an item.  This can be used to restrict access of the item (or sets of items) to a certain group of people (such as testers or admins).  For more information, see [the AlliedModders Wiki entry on Overriding Command Access in SourceMod](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)#Global_Configuration).
