@@ -2,7 +2,7 @@
 
 - `sm_cwx` opens the loadout menu.
   - As with other SourceMod commands, you can also open the menu using chat triggers.  By default these are `/cwx` and `!cwx`.
-  - `sm_c`, `sm_cust`, and `sm_custom` and their chat trigger variations are also aliased to this functionality.  However, if Custom Weapons 3 is loaded in, their menu will take priority.
+  - `sm_c`, `sm_cus`, and `sm_custom` and their chat trigger variations are also aliased to this functionality.  However, if Custom Weapons 3 is loaded in, their menu will take priority.
 
 ### Administrative commands
 
