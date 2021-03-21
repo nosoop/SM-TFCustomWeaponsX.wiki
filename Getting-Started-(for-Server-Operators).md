@@ -50,8 +50,8 @@ Here are the supported key / value entries:
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
 - `attributes_custom` is a subsection for [Custom Attribute framework attributes](https://github.com/nosoop/SM-TFCustAttr).  Follows mostly the same structure as `attributes_game`, but can be extended in certain ways.
-- `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to use an item.  This can be used to restrict access of the item (or sets of items) to a certain group of people (such as testers or admins).
+- `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to use an item.  This can be used to restrict access of the item (or sets of items that share the same command string) to a certain group of people (such as testers or admins).
   - For more information, see [the AlliedModders Wiki entry on Overriding Command Access in SourceMod](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)#Global_Configuration).
-  - If you define an `access` value, you must also set up the override &mdash; undefined access strings are default-open, and anyone can use them.
+  - If you define an `access` value, you probably also set up the override &mdash; undefined access strings are default-open, so anyone can use them if the override isn't set.
 
 To load your weapon configuration and equip your item, run `sm plugins reload cwx`.
