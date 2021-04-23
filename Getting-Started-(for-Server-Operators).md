@@ -43,6 +43,7 @@ Here are the supported key / value entries:
 - `name` defines the item name.  This is displayed to players.
 - `inherits` is a special key.  It takes a `name` from the game item schema (`items_game.txt`), and determines the item definition index, class name, and class loadout slots.  So, if you wanted to create something based on the Shortstop, you can set the value to `The Shortstop`; if you want a multi-class Shotgun, you can set it to `Upgradeable TF_WEAPON_SHOTGUN_PRIMARY`.  And so on.
   - This is not required; you can instead manually specify or override those properties through the `defindex`, `item_class`, and `used_by_classes` keys described below.
+  - A complete list of items for quick lookup is available [here](https://csrd.science/misc/econ-tf/items.html).
 - `defindex` specifies the item definition index that the item should use.
 - `item_class` specifies the entity class.
   - Unlike CW3, the full classname must be provided (that is, you need `tf_weapon_flamethrower` instead of `flamethrower`).  CWX translates multiclass item classnames on item creation time.
