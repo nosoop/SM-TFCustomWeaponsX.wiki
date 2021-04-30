@@ -30,7 +30,7 @@ A minimal weapon configuration is as follows:
 }
 ```
 
-"{my weapon id}" can be any unique identifier you want (with a limit of 63 characters), but it must not change once you've assigned it.  It's used internally to determine which items a player has equipped.  Ideas for unique identifiers include:
+"{my weapon id}" can be any unique identifier you want (with a limit of 63 characters), but it must not change once you've assigned it<sup>[1](#footnote-1)</sup>.  It's used internally to determine which items a player has equipped.  Ideas for unique identifiers include:
 
 - A UUID, such as `{3e8975f2-b1ad-40ef-b6f7-33a7a69a7df7}`
 - A name using reverse domain name notation, such as `com.github.me.MyFairAndBalancedWeapon`
@@ -57,3 +57,9 @@ Here are the supported key / value entries:
   - If you define an `access` value, you probably also set up the override &mdash; undefined access strings are default-open, so anyone can use them if the override isn't set.
 
 To load your weapon configuration and equip your item, run `sm plugins reload cwx`.
+
+----
+
+#### Footnotes
+
+1. <a name="footnote-1"></a> You technically can, but you'd need to ensure no players are using it, or you'd need to manually erase the references to the old name in the inventory backend.  This will not be done for you automatically.
