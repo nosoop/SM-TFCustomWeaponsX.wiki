@@ -55,11 +55,11 @@ Here are the supported key / value entries:
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
   - For reference, [a complete list of attributes declared in the schema is available here](https://csrd.science/misc/econ-tf/attributes.html).
 - `attributes_custom` is a subsection for [Custom Attribute framework attributes](https://github.com/nosoop/SM-TFCustAttr).  Follows mostly the same structure as `attributes_game`, but can be extended in certain ways.
-- `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to use an item.  This can be used to restrict access of the item (or sets of items that share the same command string) to a certain group of people (such as testers or admins).
+- `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to equip an item.  This can be used to restrict access of the item (or sets of items that share the same command string) to a certain group of people (such as testers or admins).
   - For more information, see [the AlliedModders Wiki entry on Overriding Command Access in SourceMod](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)#Global_Configuration).
-  - If you define an `access` value, you probably also set up the override &mdash; undefined access strings are default-open, so anyone can use them if the override isn't set.
+  - If you define an `access` value, you'll also want to set up the override &mdash; CWX treats undefined access strings as default-open, so anyone can use the item if no access modifiers are in place elsewhere (such as in `sourcemod/configs/admin_overrides.cfg`).
 
-To load your weapon configuration and equip your item, run `sm plugins reload cwx`.
+To load your weapon configuration and equip your item, reload the plugin by running `sm plugins reload cwx`.
 
 ----
 
