@@ -1,3 +1,7 @@
+## ConVars
+
+- `sm_cwx_enable_loadout` allows players to receive custom items.  If disabled, players will be unable to receive items through the loadout system, and any equipped custom items will be removed on resupply.
+
 ## Commands
 
 - `sm_cwx` opens the loadout menu.
