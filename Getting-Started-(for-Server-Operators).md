@@ -2,7 +2,7 @@
 
 The installation comes with a sample config in `configs/cwx/example_items.txt`, with one primary weapon each for Pyro and Demoman as a demonstration.
 
-Once the plugin has been loaded in, switch to Pyro, open the chat and type `/cwx`.  In the menu that pops up, select the "Primary weapon" option, and then "The Airblaster".  You will have the weapon the next time you touch the resupply locker or respawn (you will be respawned immediately if you've set your game to automatically respawn on loadout changes).
+Once the plugin has been loaded in, switch to Pyro, open the chat and type `/cwx`.  In the menu that pops up, select the "Primary weapon" option, and then "The Airblaster".  You will have the weapon the next time you touch the resupply locker or respawn; you will be respawned immediately if you've set your game to automatically respawn on loadout changes (using the `tf_respawn_on_loadoutchanges` ConVar).
 
 Switch to Demoman, then select "The 'Grenade Launcher' Launcher".
 
