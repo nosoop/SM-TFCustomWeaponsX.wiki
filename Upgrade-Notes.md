@@ -1,6 +1,6 @@
 Documented here is information on upgrading across releases of Custom Weapons X.
 
-You'll want to skim the changes in case you need to do any additional things besides unpack and copy the plugin / gamedata over an existing version.
+You'll want to skim the changes in case you need to do any additional things besides unpack and copy the plugin / gamedata / translations over an existing version.
 
 Note that versions specified are the earliest versions required to upgrade to successfully load the plugin at the time of the release; of course you should be using the latest versions of each when possible (which may be newer than the ones specified).
 
