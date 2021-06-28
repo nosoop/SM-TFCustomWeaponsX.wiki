@@ -6,3 +6,7 @@ I don't want one "official" implementation that I have to deal with packaging an
 
 - `weaponmodel override` (CAF) in [Zabaniya001/TF2CA-weaponmodel_override](https://github.com/Zabaniya001/TF2CA-weaponmodel_override)
 - `clientmodel override` (CAF) in [nosoop/SM-TFCWXBaseAttributes](https://github.com/nosoop/SM-TFCWXBaseAttributes)
+
+### Sound replacements
+
+- `sound index` (native) in [JessicaTheGunLady/SM-TF2-ReplaceSound](https://github.com/JessicaTheGunLady/SM-TF2-ReplaceSound)
