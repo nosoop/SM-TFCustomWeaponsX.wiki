@@ -10,7 +10,7 @@ To unequip the weapons, open up the menu again on Pyro / Demoman and select "[No
 
 ## Creating a new item from scratch
 
-New items can be added by adding a new text file within `configs/cwx/`.  There is no particular naming scheme to adhere to (however, no nested directories are allowed at the moment).  Multiple items can be added to one file, making it easy to organize them in groups.
+New items can be added by adding a new text file within `configs/cwx/`.  There is no particular naming scheme to adhere to (as of rr-42, these files can be placed within subdirectories as well &mdash; files in subdirectories named "disabled" will not be processed).  Multiple items can be added to one file, making it easy to organize them in groups.
 
 A minimal weapon configuration is as follows:
 
