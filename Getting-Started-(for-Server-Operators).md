@@ -36,7 +36,7 @@ A minimal weapon configuration is as follows:
 - A name using reverse domain name notation, such as `com.github.me.MyFairAndBalancedWeapon`
 - ~~Your credit card number plus the three wacky digits on the back~~
 
-This is not displayed to players on the server, but may be used in admin commands.
+This is not displayed to players on the server, but may be used in admin commands.  (It does not have to be in `{curly braces}`.)
 
 Here are the supported key / value entries:
 
