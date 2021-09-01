@@ -58,6 +58,7 @@ Here are the supported key / value entries:
 - `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to equip an item.  This can be used to restrict access of the item (or sets of items that share the same command string) to a certain group of people (such as testers or admins).
   - For more information, see [the AlliedModders Wiki entry on Overriding Command Access in SourceMod](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)#Global_Configuration).
   - If you define an `access` value, you'll also want to set up the override &mdash; CWX treats undefined access strings as default-open, so anyone can use the item if no access modifiers are in place elsewhere (such as in `sourcemod/configs/admin_overrides.cfg`).
+  - To reiterate, this is not a flag string &mdash; setting `access` to `z` will *not* restrict the item to admins with root-level access (without a corresponding command override).
 
 To load your weapon configuration and equip your item, reload the plugin by running `sm plugins reload cwx`.
 
