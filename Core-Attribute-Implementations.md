@@ -1,6 +1,6 @@
 This is a list of known attributes that implement properties that previous versions of Custom Weapons supported out of the box.
 
-I don't want one "official" implementation that I have to deal with packaging and maintaining.
+I don't want one "official" implementation that I have to deal with packaging and maintaining.  These are listed in no particular order.
 
 ### Weapon models
 
