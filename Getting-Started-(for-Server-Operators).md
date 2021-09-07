@@ -38,6 +38,8 @@ A minimal weapon configuration is as follows:
 
 This is not displayed to players on the server, but may be used in admin commands.  (It does not have to be in `{curly braces}`.)
 
+ℹ️ If you end up with duplicate identifiers, CWX will log a message indicating which file contained the duplicate on startup, and will ignore such duplicates.
+
 Here are the supported key / value entries:
 
 - `name` defines the item name.  This is displayed to players.
