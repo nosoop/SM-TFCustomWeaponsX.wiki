@@ -6,6 +6,9 @@ Note that versions specified are the earliest versions required to upgrade to su
 
 Changes in older versions that have been formatted with a ~~strikethrough~~ have newer overriding changes, so the happy path of updating from your current to the latest version should be to read over the line items that weren't stricken out.
 
+### X.0.8 (rr-47, 2021-10-20)
+- With the addition of shared plugin functionality, the admin equip commands have been moved to an optional separate plugin.  If you are using those, you will need to install that plugin.  If you're only using the menu interface to apply items, it isn't required.
+
 ### X.0.7 (rr-42, 2021-08-05)
 - Configs are now loaded within nested directories, excluding directories named `disabled`.  This is considered a breaking change, as it will affect server operators if they placed files in nested directories expecting them to not be loaded.
 
