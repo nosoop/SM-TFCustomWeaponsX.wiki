@@ -52,7 +52,9 @@ Here are the supported key / value entries:
 - `defindex` specifies the item definition index that the item should use.
 - `item_class` specifies the entity class.
   - Unlike CW3, the full classname must be provided (that is, you need `tf_weapon_flamethrower` instead of `flamethrower`).  CWX translates multiclass item classnames on item creation time.
-- `used_by_classes` is a subsection containing class names and the corresponding loadout slot that the item can be used in; this can be used to apply items on classes that don't normally support it.  This *must* match the loadout slot that the game would normally put the item in; you can't assign a primary slot item to a non-primary slot in this way.
+- `used_by_classes` is a subsection containing class names and the corresponding loadout slot that the item can be used in; this can be used to apply items on classes that don't normally support it.
+  - ⚠️ This *must* match the loadout slot that the game would normally put the item in; you can't assign a primary slot item to a non-primary slot in this way.  Except for the Spy's Revolver, because that's just an extremely weird edge case.
+  - You also can't assign a purely cosmetic item to a weapon slot (e.g. Soldier boots).
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
   - For reference, [a complete list of attributes declared in the schema is available here](https://csrd.science/misc/econ-tf/attributes.html).
