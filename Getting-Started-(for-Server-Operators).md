@@ -69,3 +69,7 @@ Here are the supported key / value entries:
 To load your weapon configuration and equip your item, reload the plugin by running `sm plugins reload cwx`.
 
 [^1]: You technically can, but you'd need to ensure no players are using it, or you'd need to manually erase the references to the old name in the inventory backend.  This will not be done for you automatically.
+
+## Extended Data
+
+With X.0.8-72aadbf (rr-50), a new `extdata` section was added.  This section is intended to have nested subsections for other plugins to retrieve and work with.
