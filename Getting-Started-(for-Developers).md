@@ -9,3 +9,12 @@
   - For an example, [see its usage in CW3toX](https://github.com/nosoop/SM-TFCW3toX/blob/c929e7338d2889d503d12d94dfc79fa633a28f59/scripting/cw3toX.sp#L128-L148).
 
 ℹ️ TODO: Add functionality to clear loadout items, and to temporarily unset custom items via native.
+
+## Item information: CWX module vs attribute
+
+If it needs to be tied to a custom item definition and can't be used outside of CWX, it should be a module.  Examples include:
+
+- Item descriptions
+- Defining resources to precache / mark for download
+
+Otherwise, writing something as an attribute provides far greater flexibility.
