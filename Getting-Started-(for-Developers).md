@@ -6,5 +6,6 @@
 - `CWX_EquipPlayerItem` immediately spawns and equips the given item UID.
 - `CWX_GetItemUIDFromEntity` returns the custom item UID attached to an weapon / wearable, if one exists.  (It does not check the UID for validity.)
 - `CWX_GetItemExtData` returns the extended data subsection for a custom item definition by name, if one exists.  (You do not have to check the UID for validity.)
+  - For an example, [see its usage in CW3toX](https://github.com/nosoop/SM-TFCW3toX/blob/c929e7338d2889d503d12d94dfc79fa633a28f59/scripting/cw3toX.sp#L128-L148).
 
 ℹ️ TODO: Add functionality to clear loadout items, and to temporarily unset custom items via native.
