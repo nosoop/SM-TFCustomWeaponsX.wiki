@@ -47,7 +47,7 @@ Here are the supported key / value entries:
   - The available shortcodes are defined in SourceMod's `configs/languages.cfg` file (you'll want to reference the config file from a [downloaded build](https://www.sourcemod.net/downloads.php?branch=stable), as the copy in the repository does not have all languages).
   - These override the displayed `name` for players based on their game's language setting.  If no `localized_name` subkey exists for an item, `name` will be displayed instead.
   - ⚠️ When localizing names, keep in mind that radio menus have a 512-byte budget, and some of that is consumed for rendering menus correctly.  Non-ASCII characters consume multiple bytes as well.
-- `inherits` is a special key.  It takes a `name` from the game item schema (`items_game.txt`), and determines the item definition index, class name, and class loadout slots.  So, if you wanted to create something based on the Shortstop, you can set the value to `The Shortstop`; if you want a multi-class Shotgun, you can set it to `Upgradeable TF_WEAPON_SHOTGUN_PRIMARY`.  And so on.
+- `inherits` is a special key.  It takes a `name` from the game item schema (`items_game.txt`), and determines the item definition index, class name, and class loadout slots.  So, if you wanted to create something based on the Shortstop, you can set the value to [`The Shortstop`](https://csrd.science/misc/econ-tf/items.html#220); if you want a multi-class Shotgun, you can set it to [`Upgradeable TF_WEAPON_SHOTGUN_PRIMARY`](https://csrd.science/misc/econ-tf/items.html#199).  And so on.
   - This is not required; you can instead manually specify or override those properties through the `defindex`, `item_class`, and `used_by_classes` keys described below.
   - For reference, [a complete list of items is available here](https://csrd.science/misc/econ-tf/items.html).  Names should be taken from the "Internal Name" column for use in the configuration file.
 - `defindex` specifies the item definition index that the item should use.
@@ -72,4 +72,4 @@ To load your weapon configuration and equip your item, reload the plugin by runn
 
 ## Extended Data
 
-With X.0.8-72aadbf (rr-50), a new `extdata` section was added.  This section is intended to have nested subsections for other plugins to retrieve and work with.
+With X.0.8-72aadbf (rr-50), a new `extdata` section was added.  This section is intended to have nested (but otherwise free-form) subsections for other plugins to retrieve and work with.  For these, you will need to refer to the documentation of any plugins using this functionality.
