@@ -60,12 +60,13 @@ Here are the supported key / value entries:
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
   - For reference, [a complete list of attributes declared in the schema is available here](https://csrd.science/misc/econ-tf/attributes.html).
+  - ⚠️ You cannot apply attributes that are read on the client side using this.  Your game client will very likely crash.
 - `attributes_custom` is a subsection for [Custom Attribute framework attributes](https://github.com/nosoop/SM-TFCustAttr).  Follows mostly the same structure as `attributes_game`, but can be extended in certain ways.
 - `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to equip an item.  This can be used to restrict access of the item (or sets of items that share the same command string) to a certain group of people (such as testers or admins).
   - For more information, see [my page on determining if a client has access to something](https://wiki.alliedmods.net/User:Nosoop/Guide/How_to_X#Determine_if_a_client_has_access_to_something), and [the AlliedModders Wiki entry on Overriding Command Access in SourceMod](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)#Global_Configuration).
   - If you define an `access` value, you'll also want to set up the override &mdash; CWX treats undefined access strings as default-open, so anyone can use the item if no access modifiers are in place elsewhere (such as in `sourcemod/configs/admin_overrides.cfg`).
   - ⚠️ To reiterate, this is *not* a flag string &mdash; setting `access` to `z` will *not* restrict the item to admins with root-level access (without a corresponding command string override).
-  - ⚠️ CWX only checks for overrides; setting access to `sm_kick` will not automatically restrict the item to players with access to that command.  You must explicitly provide an override if you want item access to be restricted.
+  - ⚠️ CWX does not inherit restrictions from existing commands; for example, setting access to `sm_kick` will *not* automatically restrict the item to players with access to that command.  You must explicitly provide an override if you want item access to be restricted.
 
 To load your weapon configuration and equip your item, reload the plugin by running `sm plugins reload cwx`.
 
