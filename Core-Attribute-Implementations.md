@@ -10,3 +10,4 @@ I don't want one "official" implementation that I have to deal with packaging an
 ### Sound replacements
 
 - `sound index` (native) in [JessicaTheGunLady/SM-TF2-ReplaceSound](https://github.com/JessicaTheGunLady/SM-TF2-ReplaceSound)
+- `replace sound` (CAF) in [gaejuck/SM-TF2-CA-ReplaceSound](https://github.com/gaejuck/SM-TF2-CA-ReplaceSound)
