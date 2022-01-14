@@ -60,7 +60,7 @@ Here are the supported key / value entries:
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
   - For reference, [a complete list of attributes declared in the schema is available here](https://csrd.science/misc/econ-tf/attributes.html).
-  - ⚠️ You cannot apply attributes that are read on the client side using this.  Your game client will very likely crash.
+  - ⚠️ You cannot apply string (and other non-primitive) attributes that are read on the client side using this.  Your game client will very likely crash.
 - `attributes_custom` is a subsection for [Custom Attribute framework attributes](https://github.com/nosoop/SM-TFCustAttr).  Follows mostly the same structure as `attributes_game`, but can be extended in certain ways.
 - `access` is a SourceMod "command string" that can be used to determine whether or not a player is allowed to equip an item.  This can be used to restrict access of the item (or sets of items that share the same command string) to a certain group of people (such as testers or admins).
   - For more information, see [my page on determining if a client has access to something](https://wiki.alliedmods.net/User:Nosoop/Guide/How_to_X#Determine_if_a_client_has_access_to_something), and [the AlliedModders Wiki entry on Overriding Command Access in SourceMod](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)#Global_Configuration).
