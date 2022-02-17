@@ -57,6 +57,8 @@ Here are the supported key / value entries:
 - `used_by_classes` is a subsection containing class names and the corresponding loadout slot that the item can be used in; this can be used to apply items on classes that don't normally support it.
   - ⚠️ This *must* match the loadout slot that the game would normally put the item in; you can't assign a primary slot item to a non-primary slot in this way.  Except for the Revolver (which is a secondary-slot item on the Spy), because that's just an extremely weird edge case.
   - You also can't assign a purely cosmetic item to a weapon slot (e.g. Soldier boots).
+  - 🧪 Unstable: As of rr-53, cosmetics may possibly be placed into any normal loadout slot.  While validity checks should pass when it comes to persistence, the item will retain the original loadout slot otherwise.
+    - e.g.: Using CWX, a Sniper can have a Razorback-like wearable as a primary item and an SMG as a secondary, but the game and other plugins will treat it as if the Sniper had two items in their secondary slot.  This _may_ result in unintended plugin behavior.
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
   - For reference, [a complete list of attributes declared in the schema is available here](https://csrd.science/misc/econ-tf/attributes.html).
