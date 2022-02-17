@@ -6,6 +6,9 @@ Note that versions specified are the earliest versions required to upgrade to su
 
 Changes in older versions that have been formatted with a ~~strikethrough~~ have newer overriding changes, so the happy path of updating from your current to the latest version should be to read over the line items that weren't stricken out.
 
+### X.0.9 (rr-53, 2022-02-17)
+- Upgraded [Econ Data][] dependency: 0.17.1 &rarr; 0.18.0
+
 ### X.0.8 (rr-47, 2021-10-20)
 - With the addition of shared plugin functionality, the admin equip commands have been moved to an optional separate plugin.  If you are using those, you will need to install that plugin.  If you're only using the menu interface to apply items, you likely do not need to install the admin equip commands plugin.
 
@@ -18,7 +21,7 @@ Changes in older versions that have been formatted with a ~~strikethrough~~ have
 
 ### X.0.3 (rr-1, 2021-03-12)
 - Added [DHooks2][] dependency: 2.2.0-detours14
-- Added [Econ Data][] dependency: 0.17.1
+- ~~Added [Econ Data][] dependency: 0.17.1~~
 - Added [TF2Attributes][] dependency: 1.7.0
 - Added [TF2 Custom Attributes][] dependency.
 - ~~Added [TF2 Utils][] dependency: 0.10.0~~
