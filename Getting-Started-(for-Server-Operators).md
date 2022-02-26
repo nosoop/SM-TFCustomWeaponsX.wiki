@@ -56,6 +56,7 @@ Here are the supported key / value entries:
   - CWX translates multiclass item classnames on item creation time, so you can use `tf_weapon_shotgun` and it'll be translated correctly for player classes that can normally equip it.
 - `used_by_classes` is a subsection containing class names and the corresponding loadout slot that the item can be used in; this can be used to apply items on classes that don't normally support it.
   - ⚠️ This *must* match the loadout slot that the game would normally put the item in; you can't assign a primary slot item to a non-primary slot in this way.  Except for the Revolver (which is a secondary-slot item on the Spy), because that's just an extremely weird edge case.
+  - ⚠️ Items can still be picked up by the class they were originally intended for, even if you specify otherwise here.
   - 🧪 Unstable: As of rr-53, cosmetics may possibly be placed into any normal loadout slot.  While validity checks should pass when it comes to persistence, the item will retain the original loadout slot otherwise.
     - e.g.: Using CWX, a Sniper can have a Razorback-like wearable as a primary item and an SMG as a secondary, but the game and other plugins will treat it as if the Sniper had two items in their secondary slot.  This is likely to result in unintended plugin behavior.
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
