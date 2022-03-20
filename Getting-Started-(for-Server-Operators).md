@@ -68,7 +68,7 @@ Here are the supported key / value entries:
   - For more information, see [my page on determining if a client has access to something](https://wiki.alliedmods.net/User:Nosoop/Guide/How_to_X#Determine_if_a_client_has_access_to_something), [the AlliedModders Wiki entry on Overriding Command Access in SourceMod](https://wiki.alliedmods.net/Overriding_Command_Access_(SourceMod)#Global_Configuration), and [the AlliedModders Wiki entry on Command and Group Overrides](https://wiki.alliedmods.net/Checking_Admin_Flags_(SourceMod_Scripting)#Command_and_Group_Overrides).
   - If you define an `access` value, you'll also want to set up the override &mdash; CWX treats undefined access strings as default-open, so anyone can use the item if no access modifiers are in place elsewhere (such as in `sourcemod/configs/admin_overrides.cfg`).
   - ⚠️ To reiterate, this is *not* a flag string &mdash; setting `access` to `z` will *not* restrict the item to admins with root-level access (without a corresponding command string override).
-  - ⚠️ CWX does not inherit restrictions from existing commands; for example, setting access to `sm_kick` will *not* automatically restrict the item to players with access to that command.  You must explicitly provide an override if you want item access to be restricted.
+  - ⚠️ CWX does not inherit restrictions from existing commands; for example, setting access to `sm_kick` will *not* perform a lookup for that admin command to see what permissions it registers.  You must explicitly provide an override if you want item access to be restricted.
 
 To load your weapon configuration and equip your item, reload the plugin by running `sm plugins reload cwx`.
 
