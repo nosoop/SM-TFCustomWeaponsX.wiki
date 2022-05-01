@@ -40,6 +40,8 @@ This is not displayed to players on the server, but may be used in admin command
 
 ℹ️ If you end up with duplicate identifiers, CWX will log a message indicating which files contain duplicates on startup, and will ignore the items specified past the first.
 
+Comments are denoted by two forward slashes `//` and continue to the end of the line.  Multiline comments `/* ... */` are not supported at this time (CWX currently uses the game's KeyValues parser internally; maybe someday it'll be switched to SMC).
+
 Here are the supported key / value entries:
 
 - `name` defines the item name.  This is displayed to players.
