@@ -1,6 +1,5 @@
 ## Natives
 
-- `CWX_IsItemUIDValid` checks if the given item UID is valid.
 - `CWX_GetPlayerLoadoutItem` returns the UID located in the given player's inventory for the specified class / loadout slot.
 - `CWX_SetPlayerLoadoutItem` adds the item with the given UID to the player's inventory.
   - If `LOADOUT_FLAG_UPDATE_BACKEND` is *not* present, the loadout item is applied temporarily &mdash; it will not replace any item the player has selected themselves.
@@ -12,6 +11,7 @@
 ### Schema
 
 - `CWX_GetItemList` returns an `ArrayList` containing all valid item UIDs.
+- `CWX_IsItemUIDValid` checks if the given item UID is valid.
 - `CWX_GetItemLoadoutSlot` returns the loadout slot that the custom item definition is assigned to for a given class.
 - `CWX_GetItemExtData` returns the extended data subsection for a custom item definition by name, if one exists.  (You do not have to check the UID for validity.)
   - For an example, [see its usage in CW3toX](https://github.com/nosoop/SM-TFCW3toX/blob/c929e7338d2889d503d12d94dfc79fa633a28f59/scripting/cw3toX.sp#L128-L148).
