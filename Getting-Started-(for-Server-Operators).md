@@ -64,6 +64,7 @@ Here are the supported key / value entries:
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
   - For reference, [a complete list of attributes declared in the schema is available here](https://csrd.science/misc/econ-tf/attributes.html).
+  - ⚠️ If you plan on making custom weapons available in MvM, take care to use attributes that do not match any MvM upgrades.  See [issue #42](https://github.com/nosoop/SM-TFCustomWeaponsX/issues/42#issuecomment-1183128614) for additional details.
   - ⚠️ You cannot apply string (and other non-primitive) attributes that are read on the client side using this.  Your game client will very likely crash.
 - `attributes_custom` is a subsection for [Custom Attribute framework attributes](https://github.com/nosoop/SM-TFCustAttr).  Follows mostly the same structure as `attributes_game`, but can be extended in certain ways.
   - You will need plugins that implement the attribute names specified under this section; see the [Public Custom Attribute Sets page](https://github.com/nosoop/SM-TFCustAttr/wiki/Public-Custom-Attribute-Sets) for implementations, or [see how to develop your own](https://github.com/nosoop/SM-TFCustAttr/wiki/Creating-Custom-Attributes).
