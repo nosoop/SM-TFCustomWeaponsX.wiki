@@ -1,3 +1,5 @@
+Since developers' needs vary, there isn't really any one-guide-fits-all for them.
+
 ## Natives
 
 ### Entity
