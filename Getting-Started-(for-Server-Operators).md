@@ -46,7 +46,7 @@ Here are the supported key / value entries:
 
 - `name` defines the item name.  This is displayed to players.
 - `localized_name` is an optional subsection containing a mapping of language shortcodes to localized item names.
-  - The available shortcodes are defined in SourceMod's `configs/languages.cfg` file (you'll want to reference the config file from a [downloaded build](https://www.sourcemod.net/downloads.php?branch=stable), as the copy in the repository does not have all languages).
+  - The available shortcodes are defined in [SourceMod's `configs/languages.cfg` file](https://github.com/alliedmodders/sourcemod/blob/master/configs/languages.cfg).
   - These override the displayed `name` for players based on their game's language setting.  If no `localized_name` subkey exists for an item, `name` will be displayed instead.
   - ⚠️ When localizing names, keep in mind that radio menus have a 512-byte budget, and some of that is consumed for rendering menus correctly.  Non-ASCII characters consume multiple bytes as well.
 - `inherits` is a special key.  It takes a `name` from the game item schema (`items_game.txt`), and determines the item definition index, class name, and class loadout slots.  So, if you wanted to create something based on the Shortstop, you can set the value to [`The Shortstop`](https://csrd.science/misc/econ-tf/items.html#220); if you want a multi-class Shotgun, you can set it to [`Upgradeable TF_WEAPON_SHOTGUN_PRIMARY`](https://csrd.science/misc/econ-tf/items.html#199).  And so on.
