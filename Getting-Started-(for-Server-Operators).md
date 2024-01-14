@@ -56,6 +56,7 @@ Here are the supported key / value entries:
 - `item_class` specifies the entity class.
   - Unlike CW3, the full classname must be provided (that is, you need `tf_weapon_flamethrower` instead of `flamethrower`).
   - CWX translates multiclass item classnames on item creation time, so you can use `tf_weapon_shotgun` and it'll be translated correctly for player classes that can normally equip it.
+    - ⚠️ For player classes that can't, you'll have to specify the modified classname directly (e.g. `tf_weapon_shotgun_soldier` when wanting to apply a secondary loadout slot Shotgun on Sniper, or something).  Or patch the game's `TranslateWeaponEntForClass` function, but that's beyond the scope of this exercise.
 - `used_by_classes` is a subsection containing class names and the corresponding loadout slot that the item can be used in; this can be used to apply items on classes that don't normally support it.
   - ⚠️ This *must* match the loadout slot that the game would normally put the item in; you can't assign a primary slot item to a non-primary slot in this way.  Except for the Revolver (which is a secondary-slot item on the Spy), because that's just an extremely weird edge case.
   - ⚠️ Items can still be picked up by the class they were originally intended for, even if you specify otherwise here.
