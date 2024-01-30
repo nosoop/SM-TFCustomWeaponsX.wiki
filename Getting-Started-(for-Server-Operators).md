@@ -63,6 +63,8 @@ Here are the supported key / value entries:
   - 🧪 Unstable: As of rr-53, cosmetics may possibly be placed into any normal loadout slot.  While validity checks should pass when it comes to persistence, the item will retain the original loadout slot otherwise.
     - e.g.: Using CWX, a Sniper can have a Razorback-like wearable as a primary item and an SMG as a secondary, but the game and other plugins will treat it as if the Sniper had two items in their secondary slot.  This is likely to result in unintended plugin behavior.
 - `keep_static_attrs` determines whether or not existing static attributes are preserved on an item.  This is enabled by default.
+  - ⚠️ If this is disabled, minmode viewmodels will not work.
+  - ⚠️ Flamethrowers all have some default static attributes that, if this option is disabled, need to be applied for particle effects to render as they normally would.
 - `attributes_game` is a subsection for native game attributes.  Key / value pairs specify attribute names and values, respectively.  Server-side string attributes like `custom projectile model` work as intended.
   - For reference, [a complete list of attributes declared in the schema is available here](https://csrd.science/misc/econ-tf/attributes.html).
   - ⚠️ If you plan on making custom weapons available in MvM, take care to use attributes that do not match any MvM upgrades, or inject new attributes so they don't overlap.  See [issue #42](https://github.com/nosoop/SM-TFCustomWeaponsX/issues/42#issuecomment-1183128614) for additional details.
