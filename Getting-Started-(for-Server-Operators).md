@@ -76,6 +76,7 @@ Here are the supported key / value entries:
   - If you define an `access` value, you'll also want to set up the override &mdash; CWX treats undefined access strings as default-open, so anyone can use the item if no access modifiers are in place elsewhere (such as in `sourcemod/configs/admin_overrides.cfg`).
   - ⚠️ To reiterate, this is *not* a flag string &mdash; setting `access` to `z` will *not* restrict the item to admins with root-level access (without a corresponding command string override).
   - ⚠️ CWX does not inherit restrictions from existing commands; for example, setting access to `sm_kick` will *not* perform a lookup for that admin command to see what permissions it registers.  You must explicitly provide an override if you want item access to be restricted.
+  - Still confused?  See [my response](https://github.com/nosoop/SM-TFCustomWeaponsX/discussions/64#discussioncomment-10369400) which goes a bit more in-depth on the system.
 
 To load your weapon configuration and equip your item, reload the plugin by running `sm plugins reload cwx`.
 
